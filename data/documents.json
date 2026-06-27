@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "id": "policy-brief-1",
+      "title": "F4P Policy Brief 1",
+      "category": "policy-brief",
+      "pages": [
+        "outcomes"
+      ],
+      "thumbnail": "assets/imported/F4P_Policy_Brief_1_v3_card_vertical.webp",
+      "pdf": "assets/imported/F4P-Policy-Brief-1_v3_final.pdf",
+      "w": 240,
+      "h": 300,
+      "alt": "F4P Policy Brief 1 cover"
+    },
+    {
+      "id": "newsletter-1",
+      "title": "1st Newsletter",
+      "category": "newsletter",
+      "pages": [
+        "dissemination"
+      ],
+      "thumbnail": "assets/imported/newsletter1.webp",
+      "pdf": "assets/imported/1st-Newsletter.pdf",
+      "w": 320,
+      "h": 440,
+      "alt": "1st Newsletter cover"
+    },
+    {
+      "id": "newsletter-2",
+      "title": "Newsletter Issue 2",
+      "category": "newsletter",
+      "pages": [
+        "dissemination"
+      ],
+      "thumbnail": "assets/imported/newsletter2.webp",
+      "pdf": "assets/imported/newsletter_2.pdf",
+      "w": 320,
+      "h": 440,
+      "alt": "Newsletter issue 2 cover"
+    },
+    {
+      "id": "newsletter-3",
+      "title": "Newsletter Issue 3",
+      "category": "newsletter",
+      "pages": [
+        "dissemination"
+      ],
+      "thumbnail": "assets/imported/newsletter3.webp",
+      "pdf": "assets/imported/newsletter_3.pdf",
+      "w": 320,
+      "h": 440,
+      "alt": "Newsletter issue 3 cover"
+    },
+    {
+      "id": "poster-roll-up",
+      "title": "FUTURE4PRIMA Roll-up Poster",
+      "category": "poster",
+      "pages": [
+        "media-kit"
+      ],
+      "thumbnail": "assets/imported/POSTER.webp",
+      "pdf": "assets/imported/Poster-F4P-70x100cm.pdf",
+      "w": 320,
+      "h": 440,
+      "alt": "FUTURE4PRIMA roll-up poster"
+    },
+    {
+      "id": "leaflet",
+      "title": "FUTURE4PRIMA Leaflet",
+      "category": "leaflet",
+      "pages": [
+        "media-kit"
+      ],
+      "thumbnail": "assets/imported/LEAFLET-FP4-UPDATE.webp",
+      "pdf": "assets/imported/LEAFLET-F4P-UPDATE-2.pdf",
+      "w": 320,
+      "h": 440,
+      "alt": "FUTURE4PRIMA leaflet"
+    },
+    {
+      "id": "logo",
+      "title": "FUTURE4PRIMA Logo",
+      "category": "brand",
+      "pages": [
+        "media-kit"
+      ],
+      "thumbnail": "assets/imported/logo.webp",
+      "pdf": "assets/imported/logo.png",
+      "w": 320,
+      "h": 320,
+      "alt": "FUTURE4PRIMA logo"
+    },
+    {
+      "id": "visual-identity",
+      "title": "Visual Identity Guidelines",
+      "category": "brand",
+      "pages": [
+        "media-kit"
+      ],
+      "thumbnail": "assets/imported/logo.webp",
+      "pdf": "assets/imported/FUTURE4PRIMA-Visual-Identity.pdf",
+      "w": 320,
+      "h": 320,
+      "alt": "FUTURE4PRIMA visual identity"
+    }
+  ]
+}

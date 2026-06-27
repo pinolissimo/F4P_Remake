@@ -1,0 +1,87 @@
+/* F4P — Mobile-first responsive system (6 breakpoints) */
+:root {
+  --bp-xs: 0;
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+
+  --f4p-slide-gap: 20px;
+  --f4p-slides-visible: 1;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --f4p-slide-gap: 24px;
+    --f4p-slides-visible: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root { --f4p-slides-visible: 3; }
+}
+
+@media (min-width: 1280px) {
+  :root { --f4p-slides-visible: 4; }
+}
+
+/* Navbar — mobile drawer breakpoint */
+@media (max-width: 1023px) {
+  f4p-navbar { --f4p-nav-drawer: 1; }
+}
+
+/* Hero CTA — fluid type */
+.f4p-hero-cta h2 {
+  font-size: clamp(1.25rem, 2.5vw + 0.5rem, 2rem);
+}
+
+.f4p-hero-cta p {
+  font-size: clamp(0.9rem, 1.2vw + 0.4rem, 1.05rem);
+}
+
+/* Sections — spacing scale */
+.f4p-section {
+  padding-block: clamp(40px, 6vw + 16px, 96px);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+.f4p-section-head h1,
+.f4p-section-head h2 {
+  font-size: clamp(1.5rem, 2.5vw + 0.75rem, 2.5rem);
+}
+
+/* Posts sliders — host hints for shadow components */
+.f4p-posts-section vds-posts-slider {
+  display: block;
+  width: 100%;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
+}
+
+/* Listing grids */
+@media (min-width: 480px) {
+  .f4p-posts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .f4p-posts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+
+/* Page content offset — navbar height */
+@media (max-width: 767px) {
+  .f4p-page-content {
+    padding-top: 72px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .vds-container {
+    max-width: min(var(--vds-max-width-wide, 1200px), 92vw);
+  }
+}

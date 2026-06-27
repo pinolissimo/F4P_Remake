@@ -1,0 +1,141 @@
+/* ============================================================
+   VDS Engine 5 — Design tokens (Apple/macOS DNA)
+   Global --vds-* custom properties. Light + dark native.
+   These tokens are inherited into every component's Shadow DOM.
+   ============================================================ */
+
+:root {
+  /* Typography */
+  --vds-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing scale (generous, Apple-like) */
+  --vds-space-2xs: 4px;
+  --vds-space-xs: 8px;
+  --vds-space-sm: 12px;
+  --vds-space-md: 16px;
+  --vds-space-lg: 24px;
+  --vds-space-xl: 40px;
+  --vds-space-2xl: 64px;
+  --vds-space-3xl: 96px;
+  --vds-space-4xl: 128px;
+
+  /* Radius */
+  --vds-radius-sm: 8px;
+  --vds-radius-md: 12px;
+  --vds-radius-lg: 18px;
+  --vds-radius-xl: 24px;
+  --vds-radius-2xl: 32px;
+  --vds-radius-pill: 999px;
+
+  /* Glass blur */
+  --vds-blur-glass: 22px;
+
+  /* Widths */
+  --vds-max-width: 1200px;
+  --vds-max-width-wide: 1360px;
+  --vds-max-width-narrow: 720px;
+
+  /* Motion (GPU-safe only) */
+  --vds-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --vds-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --vds-motion-fast: 0.2s;
+  --vds-motion-normal: 0.32s;
+  --vds-motion-slow: 0.6s;
+
+  /* Brand accent ramp (shared light/dark) */
+  --vds-accent-violet: #6e8bff;
+  --vds-accent-cyan: #2bd4ff;
+
+  /* Solid CTA blue for white text — WCAG AA in BOTH themes (white ≥ 4.5:1).
+     Decorative/text accent stays brighter; this is only for white-on-blue fills. */
+  --vds-color-accent-cta: #0062cc;
+  --vds-color-accent-cta-hover: #0056b3;
+
+  /* z-index scale */
+  --vds-z-nav: 1000;
+  --vds-z-fab: 1100;
+  --vds-z-modal: 2000;
+}
+
+/* ---------- LIGHT (default) ---------- */
+:root,
+:root[data-theme="light"] {
+  --vds-color-bg: #fbfbfd;
+  --vds-color-bg-grad-start: #ffffff;
+  --vds-color-bg-grad-end: #f2f3f7;
+  --vds-color-surface: #ffffff;
+  --vds-color-surface-2: #f5f5f7;
+  --vds-color-surface-glass: rgba(255, 255, 255, 0.72);
+  --vds-color-surface-glass-strong: rgba(255, 255, 255, 0.85);
+  --vds-color-text-primary: #1d1d1f;
+  --vds-color-text-secondary: #6e6e73;
+  --vds-color-text-tertiary: #86868b;
+  --vds-color-border: rgba(0, 0, 0, 0.08);
+  --vds-color-border-strong: rgba(0, 0, 0, 0.14);
+  --vds-color-accent: #0071e3;
+  --vds-color-accent-hover: #0077ed;
+  --vds-color-accent-soft: rgba(0, 113, 227, 0.1);
+  --vds-color-on-accent: #ffffff;
+  --vds-color-success: #1d9f5b;
+  --vds-color-danger: #d2453a;
+
+  --vds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --vds-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.05), 0 12px 24px rgba(0, 0, 0, 0.06);
+  --vds-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.08), 0 24px 60px rgba(0, 0, 0, 0.1);
+  --vds-shadow-glow: 0 0 0 1px rgba(0, 113, 227, 0.18), 0 18px 50px rgba(0, 113, 227, 0.18);
+}
+
+/* ---------- DARK ---------- */
+:root[data-theme="dark"] {
+  --vds-color-bg: #000000;
+  --vds-color-bg-grad-start: #000000;
+  --vds-color-bg-grad-end: #161618;
+  --vds-color-surface: #1c1c1e;
+  --vds-color-surface-2: #2a2a2d;
+  --vds-color-surface-glass: rgba(28, 28, 30, 0.66);
+  --vds-color-surface-glass-strong: rgba(28, 28, 30, 0.82);
+  --vds-color-text-primary: #f5f5f7;
+  --vds-color-text-secondary: #a1a1a6;
+  --vds-color-text-tertiary: #86868b;
+  --vds-color-border: rgba(255, 255, 255, 0.1);
+  --vds-color-border-strong: rgba(255, 255, 255, 0.18);
+  --vds-color-accent: #2997ff;
+  --vds-color-accent-hover: #47a3ff;
+  --vds-color-accent-soft: rgba(41, 151, 255, 0.14);
+  --vds-color-on-accent: #ffffff;
+  --vds-color-success: #34d27b;
+  --vds-color-danger: #ff6b5e;
+
+  --vds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.5);
+  --vds-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4), 0 12px 24px rgba(0, 0, 0, 0.5);
+  --vds-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5), 0 24px 60px rgba(0, 0, 0, 0.6);
+  --vds-shadow-glow: 0 0 0 1px rgba(41, 151, 255, 0.3), 0 18px 60px rgba(41, 151, 255, 0.25);
+}
+
+/* Auto dark when no explicit choice saved */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --vds-color-bg: #000000;
+    --vds-color-bg-grad-start: #000000;
+    --vds-color-bg-grad-end: #161618;
+    --vds-color-surface: #1c1c1e;
+    --vds-color-surface-2: #2a2a2d;
+    --vds-color-surface-glass: rgba(28, 28, 30, 0.66);
+    --vds-color-surface-glass-strong: rgba(28, 28, 30, 0.82);
+    --vds-color-text-primary: #f5f5f7;
+    --vds-color-text-secondary: #a1a1a6;
+    --vds-color-text-tertiary: #86868b;
+    --vds-color-border: rgba(255, 255, 255, 0.1);
+    --vds-color-border-strong: rgba(255, 255, 255, 0.18);
+    --vds-color-accent: #2997ff;
+    --vds-color-accent-hover: #47a3ff;
+    --vds-color-accent-soft: rgba(41, 151, 255, 0.14);
+    --vds-color-on-accent: #ffffff;
+    --vds-color-success: #34d27b;
+    --vds-color-danger: #ff6b5e;
+    --vds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.5);
+    --vds-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4), 0 12px 24px rgba(0, 0, 0, 0.5);
+    --vds-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5), 0 24px 60px rgba(0, 0, 0, 0.6);
+    --vds-shadow-glow: 0 0 0 1px rgba(41, 151, 255, 0.3), 0 18px 60px rgba(41, 151, 255, 0.25);
+  }
+}

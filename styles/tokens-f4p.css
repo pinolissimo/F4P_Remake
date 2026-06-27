@@ -1,0 +1,63 @@
+/* FUTURE4PRIMA — brand tokens overlay on VDS base */
+:root {
+  --f4p-primary: #1370b7;
+  --f4p-secondary: #ffb12c;
+  --f4p-text-green: #94c125;
+  --f4p-accent: #ef752d;
+  --f4p-cyan: #00bad1;
+  --f4p-nav-active: #ffb12c;
+  --f4p-nav-text: #1a1b1e;
+  --f4p-nav-font: "Red Hat Display", sans-serif;
+  --f4p-nav-size: 18px;
+  --f4p-search-bg: #e8f0f8;
+
+  /* responsive breakpoints (mobile-first min-width) */
+  --bp-xs: 0;
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+  /* fixed navbar height — scroll-padding + .f4p-page-content only (hero is full-bleed under nav) */
+  --f4p-navbar-height: 120px;
+  --f4p-slide-gap: 20px;
+  --f4p-slides-visible: 1;
+
+  /* legacy aliases */
+  --f4p-blue: var(--f4p-primary);
+  --f4p-orange: var(--f4p-secondary);
+  --f4p-green: var(--f4p-text-green);
+
+  --vds-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --vds-color-accent: var(--f4p-primary);
+  --vds-color-accent-hover: #0f5f9e;
+  --v4p-color-accent-soft: rgba(19, 112, 183, 0.12);
+  --vds-color-accent-soft: rgba(19, 112, 183, 0.12);
+  --vds-color-accent-cta: var(--f4p-primary);
+  --vds-color-accent-cta-hover: #0f5f9e;
+
+  --vds-accent-violet: var(--f4p-text-green);
+  --vds-accent-cyan: var(--f4p-secondary);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --f4p-navbar-height: 150px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --f4p-navbar-height: 170px;
+  }
+}
+
+:root,
+:root[data-theme="light"] {
+  --vds-color-bg: #f8fafc;
+  --vds-color-bg-grad-start: #ffffff;
+  --vds-color-bg-grad-end: #eef4f9;
+  --vds-color-surface: #ffffff;
+  --vds-color-surface-2: #f0f5fa;
+}

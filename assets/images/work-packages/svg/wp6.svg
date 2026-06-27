@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="WP6 FOSTERING PROGRESS ON UN AGENDA 2030 SDGS AND EU GREEN DEAL">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef6fc"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e6e3a"/>
+      <stop offset="50%" stop-color="#00BAD1"/>
+      <stop offset="100%" stop-color="#FFB12C"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0e6e3a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" rx="20"/>
+  <rect x="0" y="0" width="800" height="8" fill="url(#accentBar)" rx="20"/>
+  <circle cx="720" cy="80" r="46" fill="#00BAD1" opacity="0.12"/>
+  <circle cx="760" cy="420" r="64" fill="#FFB12C" opacity="0.1"/>
+  <rect x="640" y="300" width="90" height="90" rx="18" fill="#94C125" opacity="0.12" transform="rotate(18 685 345)"/>
+  <g filter="url(#shadow)">
+    <rect x="36" y="36" width="128" height="128" rx="24" fill="#0e6e3a"/>
+    <text x="100" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" letter-spacing="2">WP</text>
+    <text x="100" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff">6</text>
+  </g>
+  <text x="200" y="88" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#0e6e3a"><tspan x="200" dy="0">FOSTERING PROGRESS ON UN</tspan><tspan x="200" dy="34">AGENDA 2030 SDGS AND EU</tspan><tspan x="200" dy="34">GREEN DEAL</tspan></text>
+  <line x1="200" y1="175" x2="760" y2="175" stroke="#0e6e3a" stroke-width="2" opacity="0.25"/>
+  
+    <g transform="translate(200,192) scale(1.1666666666666667)" color="#0e6e3a"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <circle cx="248" cy="206" r="4" fill="#0e6e3a"/>
+    <text x="262" y="210" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#2c3e50">Assess progress on SDGs and EGD, prioritize urgent R&amp;I investments,…</text>
+    <g transform="translate(200,264) scale(1.1666666666666667)" color="#0e6e3a"><path d="M2 20l8-8M14 6l4 4M10 10l4 4M18 2l4 4-2 2-4-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <circle cx="248" cy="278" r="4" fill="#0e6e3a"/>
+    <text x="262" y="282" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#2c3e50">Provide decision-makers with tools for evaluating R&amp;I impact on…</text>
+  <g transform="translate(620,360)">
+    <g transform="translate(0,0) scale(1.5)" color="#EF752D"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g transform="translate(56,0) scale(1.5)" color="#94C125"><path d="M2 20l8-8M14 6l4 4M10 10l4 4M18 2l4 4-2 2-4-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g transform="translate(112,0) scale(1.5)" color="#00BAD1"><ellipse cx="12" cy="5" rx="9" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3" fill="none" stroke="currentColor" stroke-width="2"/></g>
+  </g>
+  <text x="40" y="472" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#8899aa" letter-spacing="0.08em">FUTURE4PRIMA</text>
+  <text x="760" y="472" text-anchor="end" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#8899aa">Work Package 6</text>
+</svg>

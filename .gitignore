@@ -1,0 +1,21 @@
+﻿# Dependencies
+node_modules/
+
+# Secrets and environment
+.env
+.env.*
+*.pem
+secrets/
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / local
+.vscode/
+*.log
+
+# MP4 sorgente ~104MB — supera limite GitHub 100MB; backup video via FUTURE4PRIMA.webm
+assets/video/FUTURE4PRIMA.mp4

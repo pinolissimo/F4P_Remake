@@ -1,0 +1,143 @@
+[
+  {
+    "id": 3,
+    "count": 6,
+    "description": "",
+    "link": "https://future4prima.eu/category/events/",
+    "name": "Events",
+    "slug": "events",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories/3",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/posts?categories=3"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "count": 6,
+    "description": "",
+    "link": "https://future4prima.eu/category/events/external/",
+    "name": "External",
+    "slug": "external",
+    "taxonomy": "category",
+    "parent": 3,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories/8",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "up": [
+        {
+          "embeddable": true,
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories/3"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/posts?categories=8"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "count": 30,
+    "description": "",
+    "link": "https://future4prima.eu/category/news/",
+    "name": "News",
+    "slug": "news",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://future4prima.eu/wp-json/wp/v2/posts?categories=1"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

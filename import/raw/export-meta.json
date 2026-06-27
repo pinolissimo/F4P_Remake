@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-06-27T11:28:05.130Z",
+  "source": "https://future4prima.eu",
+  "endpoints": [
+    "https://future4prima.eu/wp-json/wp/v2/posts?per_page=100&context=view",
+    "https://future4prima.eu/wp-json/wp/v2/pages?per_page=100&context=view",
+    "https://future4prima.eu/wp-json/wp/v2/media?per_page=100",
+    "https://future4prima.eu/wp-json/wp/v2/categories?per_page=100"
+  ],
+  "counts": {
+    "posts": {
+      "exported": 36,
+      "apiTotal": 36
+    },
+    "pages": {
+      "exported": 16,
+      "apiTotal": 16
+    },
+    "media": {
+      "exported": 242,
+      "apiTotal": 242
+    },
+    "categories": {
+      "exported": 3,
+      "apiTotal": 3
+    }
+  },
+  "errors": []
+}

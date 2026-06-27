@@ -1,0 +1,1700 @@
+{
+  "timestamp": "2026-06-27T11:28:29.142Z",
+  "mediaApiTotal": 242,
+  "uniqueUrlsQueued": 176,
+  "downloaded": 176,
+  "skippedExisting": 0,
+  "failed": 0,
+  "homepagePage": {
+    "id": 78,
+    "slug": "homepage",
+    "link": "https://future4prima.eu/"
+  },
+  "items": [
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/CYPRUS-24-6.png",
+      "dest": "CYPRUS-24-6.png",
+      "status": "ok",
+      "bytes": 270628,
+      "tags": [
+        "featured-post-4388",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.46.54-e1782558655679.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.46.54-e1782558655679.jpeg",
+      "status": "ok",
+      "bytes": 64542,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.45.54-2-1024x461.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.45.54-2-1024x461.jpeg",
+      "status": "ok",
+      "bytes": 73121,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.45.53-4-1024x461.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.45.53-4-1024x461.jpeg",
+      "status": "ok",
+      "bytes": 61855,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/SLIDEcYPRUS.png",
+      "dest": "SLIDEcYPRUS.png",
+      "status": "ok",
+      "bytes": 890098,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/SLIDECYPRUS2.png",
+      "dest": "SLIDECYPRUS2.png",
+      "status": "ok",
+      "bytes": 1292318,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.45.52-1024x461.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.45.52-1024x461.jpeg",
+      "status": "ok",
+      "bytes": 83053,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.45.53-5-1024x461.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.45.53-5-1024x461.jpeg",
+      "status": "ok",
+      "bytes": 88667,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.45.53-6-1024x461.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.45.53-6-1024x461.jpeg",
+      "status": "ok",
+      "bytes": 73196,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-27-at-08.45.53-1024x461.jpeg",
+      "dest": "WhatsApp-Image-2026-06-27-at-08.45.53-1024x461.jpeg",
+      "status": "ok",
+      "bytes": 84380,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/winners.jpg",
+      "dest": "winners.jpg",
+      "status": "ok",
+      "bytes": 96533,
+      "tags": [
+        "inline-post-4388"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/06/F4P-EIESB-Preparatory-Meeting-Sets-the-Stage-for-Cyprus-Impact-Pathway-Workshop.png",
+      "dest": "F4P-EIESB-Preparatory-Meeting-Sets-the-Stage-for-Cyprus-Impact-Pathway-Workshop.png",
+      "status": "ok",
+      "bytes": 314003,
+      "tags": [
+        "featured-post-4364",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/elementor/thumbs/F4P-EIESB-Preparatory-Meeting-Sets-the-Stage-for-Cyprus-Impact-Pathway-Workshop-row3zk3cyq3bvi0tjvu2ahyimi28f5yg8dsv4eieho.png",
+      "dest": "F4P-EIESB-Preparatory-Meeting-Sets-the-Stage-for-Cyprus-Impact-Pathway-Workshop-row3zk3cyq3bvi0tjvu2ahyimi28f5yg8dsv4eieho.png",
+      "status": "ok",
+      "bytes": 259086,
+      "tags": [
+        "inline-post-4364"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/04/call-for-tender-exc.png",
+      "dest": "call-for-tender-exc.png",
+      "status": "ok",
+      "bytes": 441023,
+      "tags": [
+        "featured-post-4351",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2026/04/call-for-tender.png",
+      "dest": "call-for-tender.png",
+      "status": "ok",
+      "bytes": 1990247,
+      "tags": [
+        "inline-post-4351"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/12/F4P-EIESB.png",
+      "dest": "F4P-EIESB.png",
+      "status": "ok",
+      "bytes": 290641,
+      "tags": [
+        "featured-post-4301",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/12/Future4PRIMA-EIESB-GRUPPO.jpg",
+      "dest": "Future4PRIMA-EIESB-GRUPPO.jpg",
+      "status": "ok",
+      "bytes": 150573,
+      "tags": [
+        "inline-post-4301"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/12/F4P-EIESB-4.png",
+      "dest": "F4P-EIESB-4.png",
+      "status": "ok",
+      "bytes": 2637428,
+      "tags": [
+        "inline-post-4301"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/BRUXELLES-23-OTTOBRE.png",
+      "dest": "BRUXELLES-23-OTTOBRE.png",
+      "status": "ok",
+      "bytes": 320937,
+      "tags": [
+        "featured-post-4286",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/brux2.jpg",
+      "dest": "brux2.jpg",
+      "status": "ok",
+      "bytes": 240731,
+      "tags": [
+        "inline-post-4286"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/brux1.jpg",
+      "dest": "brux1.jpg",
+      "status": "ok",
+      "bytes": 231435,
+      "tags": [
+        "inline-post-4286"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/brux3.jpg",
+      "dest": "brux3.jpg",
+      "status": "ok",
+      "bytes": 183748,
+      "tags": [
+        "inline-post-4286"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/news-Malta.png",
+      "dest": "news-Malta.png",
+      "status": "ok",
+      "bytes": 356086,
+      "tags": [
+        "featured-post-4273",
+        "inline-post-4273",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/malta1.webp",
+      "dest": "malta1.webp",
+      "status": "ok",
+      "bytes": 101408,
+      "tags": [
+        "inline-post-4273"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/SOFIA-news.png",
+      "dest": "SOFIA-news.png",
+      "status": "ok",
+      "bytes": 263090,
+      "tags": [
+        "featured-post-4252",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/sofia-ritaglio.jpg",
+      "dest": "sofia-ritaglio.jpg",
+      "status": "ok",
+      "bytes": 594920,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/sofia2.jpg",
+      "dest": "sofia2.jpg",
+      "status": "ok",
+      "bytes": 253200,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/sofia2-1.jpg",
+      "dest": "sofia2-1.jpg",
+      "status": "ok",
+      "bytes": 253200,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/IMG-20251009-WA0001.jpg",
+      "dest": "IMG-20251009-WA0001.jpg",
+      "status": "ok",
+      "bytes": 209474,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/IMG-20251008-WA0019.jpg",
+      "dest": "IMG-20251008-WA0019.jpg",
+      "status": "ok",
+      "bytes": 401694,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/IMG-20251008-WA0012.jpg",
+      "dest": "IMG-20251008-WA0012.jpg",
+      "status": "ok",
+      "bytes": 255414,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/IMG-20251008-WA0008.jpg",
+      "dest": "IMG-20251008-WA0008.jpg",
+      "status": "ok",
+      "bytes": 222012,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/10/IMG-20251008-WA0011.jpg",
+      "dest": "IMG-20251008-WA0011.jpg",
+      "status": "ok",
+      "bytes": 284416,
+      "tags": [
+        "inline-post-4252"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/SURVEY.png",
+      "dest": "SURVEY.png",
+      "status": "ok",
+      "bytes": 82473,
+      "tags": [
+        "featured-post-4165",
+        "inline-post-4165",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/QR-SURVEY2.png",
+      "dest": "QR-SURVEY2.png",
+      "status": "ok",
+      "bytes": 37934,
+      "tags": [
+        "inline-post-4165"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-EIESB-Validation-Meeting-defines-key-innovation-instruments-for-PRIMA-2.png",
+      "dest": "F4P-EIESB-Validation-Meeting-defines-key-innovation-instruments-for-PRIMA-2.png",
+      "status": "ok",
+      "bytes": 173644,
+      "tags": [
+        "featured-post-4156",
+        "inline-page-1215",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-29",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/group-picture.png",
+      "dest": "group-picture.png",
+      "status": "ok",
+      "bytes": 1087873,
+      "tags": [
+        "inline-post-4156"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/validation_meeting.jpg",
+      "dest": "validation_meeting.jpg",
+      "status": "ok",
+      "bytes": 160706,
+      "tags": [
+        "inline-post-4156"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/casablanca.png",
+      "dest": "casablanca.png",
+      "status": "ok",
+      "bytes": 248622,
+      "tags": [
+        "featured-post-4134",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG1-870x520.jpg",
+      "dest": "F4P-NEWS_5-9_IMG1-870x520.jpg",
+      "status": "ok",
+      "bytes": 71356,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG2-800x557.jpg",
+      "dest": "F4P-NEWS_5-9_IMG2-800x557.jpg",
+      "status": "ok",
+      "bytes": 71204,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG3.jpg",
+      "dest": "F4P-NEWS_5-9_IMG3.jpg",
+      "status": "ok",
+      "bytes": 35946,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG4.jpg",
+      "dest": "F4P-NEWS_5-9_IMG4.jpg",
+      "status": "ok",
+      "bytes": 99334,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG5-800x557.jpg",
+      "dest": "F4P-NEWS_5-9_IMG5-800x557.jpg",
+      "status": "ok",
+      "bytes": 58051,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG6.jpg",
+      "dest": "F4P-NEWS_5-9_IMG6.jpg",
+      "status": "ok",
+      "bytes": 78916,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG7.jpg",
+      "dest": "F4P-NEWS_5-9_IMG7.jpg",
+      "status": "ok",
+      "bytes": 141501,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG9-800x557.jpg",
+      "dest": "F4P-NEWS_5-9_IMG9-800x557.jpg",
+      "status": "ok",
+      "bytes": 63284,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG8-800x557.jpg",
+      "dest": "F4P-NEWS_5-9_IMG8-800x557.jpg",
+      "status": "ok",
+      "bytes": 76651,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/F4P-NEWS_5-9_IMG10.jpg",
+      "dest": "F4P-NEWS_5-9_IMG10.jpg",
+      "status": "ok",
+      "bytes": 124064,
+      "tags": [
+        "inline-post-4134"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/FUTURE4PRIMA-Propels-Mediterranean-Green-Transition.png",
+      "dest": "FUTURE4PRIMA-Propels-Mediterranean-Green-Transition.png",
+      "status": "ok",
+      "bytes": 314473,
+      "tags": [
+        "featured-post-4031",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/eubruxelles-scaled-e1751232558848-870x520.jpg",
+      "dest": "eubruxelles-scaled-e1751232558848-870x520.jpg",
+      "status": "ok",
+      "bytes": 86287,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/23gt2-800x557.jpg",
+      "dest": "23gt2-800x557.jpg",
+      "status": "ok",
+      "bytes": 78642,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/23gt03-774x557.png",
+      "dest": "23gt03-774x557.png",
+      "status": "ok",
+      "bytes": 585652,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/greenw4.jpg",
+      "dest": "greenw4.jpg",
+      "status": "ok",
+      "bytes": 384478,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/greenw2-800x557.jpg",
+      "dest": "greenw2-800x557.jpg",
+      "status": "ok",
+      "bytes": 100482,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/greenw3.jpg",
+      "dest": "greenw3.jpg",
+      "status": "ok",
+      "bytes": 83874,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/business-1024x994.jpg",
+      "dest": "business-1024x994.jpg",
+      "status": "ok",
+      "bytes": 135911,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/riccaboni_riconfermato.jpeg",
+      "dest": "riccaboni_riconfermato.jpeg",
+      "status": "ok",
+      "bytes": 162768,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/bt1.jpg",
+      "dest": "bt1.jpg",
+      "status": "ok",
+      "bytes": 65743,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/bt3.jpg",
+      "dest": "bt3.jpg",
+      "status": "ok",
+      "bytes": 57039,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/bt2.jpg",
+      "dest": "bt2.jpg",
+      "status": "ok",
+      "bytes": 61217,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/catalunia1-e1751239455497-870x520.jpg",
+      "dest": "catalunia1-e1751239455497-870x520.jpg",
+      "status": "ok",
+      "bytes": 87679,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/catalunia2-600x353.png",
+      "dest": "catalunia2-600x353.png",
+      "status": "ok",
+      "bytes": 366045,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/1751056773778.jpeg",
+      "dest": "1751056773778.jpeg",
+      "status": "ok",
+      "bytes": 221401,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/abm5-800x557.png",
+      "dest": "abm5-800x557.png",
+      "status": "ok",
+      "bytes": 572943,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/abm2-800x557.png",
+      "dest": "abm2-800x557.png",
+      "status": "ok",
+      "bytes": 446028,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/abm4-800x557.png",
+      "dest": "abm4-800x557.png",
+      "status": "ok",
+      "bytes": 569772,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/abm1-800x557.png",
+      "dest": "abm1-800x557.png",
+      "status": "ok",
+      "bytes": 623554,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/abm3-1024x767.jpg",
+      "dest": "abm3-1024x767.jpg",
+      "status": "ok",
+      "bytes": 96071,
+      "tags": [
+        "inline-post-4031"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/PRIMA-2-Validation-Workshop_post.png",
+      "dest": "PRIMA-2-Validation-Workshop_post.png",
+      "status": "ok",
+      "bytes": 416768,
+      "tags": [
+        "featured-post-4018",
+        "inline-post-4018",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/PRIMA-2-Validation-Workshop_articolo.png",
+      "dest": "PRIMA-2-Validation-Workshop_articolo.png",
+      "status": "ok",
+      "bytes": 318152,
+      "tags": [
+        "inline-post-4018"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/Innovative_Mediterranean_Solutions.png",
+      "dest": "Innovative_Mediterranean_Solutions.png",
+      "status": "ok",
+      "bytes": 232671,
+      "tags": [
+        "featured-post-3980",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/Jury.png",
+      "dest": "Jury.png",
+      "status": "ok",
+      "bytes": 2644995,
+      "tags": [
+        "inline-post-3980"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/video-pitching.png",
+      "dest": "video-pitching.png",
+      "status": "ok",
+      "bytes": 853600,
+      "tags": [
+        "inline-post-3980"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/F4P-EIESB-Charts-the-Future-of-Mediterranean-Innovation.png",
+      "dest": "F4P-EIESB-Charts-the-Future-of-Mediterranean-Innovation.png",
+      "status": "ok",
+      "bytes": 313385,
+      "tags": [
+        "featured-post-3972",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/7af47e3a-0888-4fc3-a8c1-28125a4a402d.jpeg",
+      "dest": "7af47e3a-0888-4fc3-a8c1-28125a4a402d.jpeg",
+      "status": "ok",
+      "bytes": 305027,
+      "tags": [
+        "inline-post-3972"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/28-May-2025-Stakeholder-Board-.png",
+      "dest": "28-May-2025-Stakeholder-Board-.png",
+      "status": "ok",
+      "bytes": 205618,
+      "tags": [
+        "featured-post-3870",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/GroupPicture.jpg",
+      "dest": "GroupPicture.jpg",
+      "status": "ok",
+      "bytes": 72514,
+      "tags": [
+        "inline-post-3870"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/04/POST-F4PRIMA-WEBSITE-aprile.png",
+      "dest": "POST-F4PRIMA-WEBSITE-aprile.png",
+      "status": "ok",
+      "bytes": 231868,
+      "tags": [
+        "featured-post-3836",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/04/toraprile2.jpg",
+      "dest": "toraprile2.jpg",
+      "status": "ok",
+      "bytes": 167963,
+      "tags": [
+        "inline-post-3836"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/02/Expert-for-Prima2Business-services.jpg",
+      "dest": "Expert-for-Prima2Business-services.jpg",
+      "status": "ok",
+      "bytes": 34720,
+      "tags": [
+        "featured-post-3785",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/02/Call-for-Expert-for-Prima2Business-Services-grande.jpg",
+      "dest": "Call-for-Expert-for-Prima2Business-Services-grande.jpg",
+      "status": "ok",
+      "bytes": 105841,
+      "tags": [
+        "inline-post-3785"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/02/EIESB-Kick-Off-GroupPhoto-news2.png",
+      "dest": "EIESB-Kick-Off-GroupPhoto-news2.png",
+      "status": "ok",
+      "bytes": 236134,
+      "tags": [
+        "featured-post-3765",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/02/EIESB-Kick-Off-GroupPhoto.jpg",
+      "dest": "EIESB-Kick-Off-GroupPhoto.jpg",
+      "status": "ok",
+      "bytes": 146290,
+      "tags": [
+        "inline-post-3765"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/12/ITALY-WORKSHOP.png",
+      "dest": "ITALY-WORKSHOP.png",
+      "status": "ok",
+      "bytes": 123410,
+      "tags": [
+        "featured-post-3680",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/12/ITALY-WORKSHOP.jpg",
+      "dest": "ITALY-WORKSHOP.jpg",
+      "status": "ok",
+      "bytes": 63684,
+      "tags": [
+        "inline-post-3680"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/12/ITALY-WORKSHOP2.jpg",
+      "dest": "ITALY-WORKSHOP2.jpg",
+      "status": "ok",
+      "bytes": 164418,
+      "tags": [
+        "inline-post-3680"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/12/ITALY-WORKSHOP4.png",
+      "dest": "ITALY-WORKSHOP4.png",
+      "status": "ok",
+      "bytes": 222254,
+      "tags": [
+        "inline-post-3680"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/12/Workshop-exerpt-image.jpg",
+      "dest": "Workshop-exerpt-image.jpg",
+      "status": "ok",
+      "bytes": 112508,
+      "tags": [
+        "featured-post-3641",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-33",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/12/Workshop-MUR.jpg",
+      "dest": "Workshop-MUR.jpg",
+      "status": "ok",
+      "bytes": 111352,
+      "tags": [
+        "inline-post-3641"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/MEDA-NEWS.jpg",
+      "dest": "MEDA-NEWS.jpg",
+      "status": "ok",
+      "bytes": 197690,
+      "tags": [
+        "featured-post-3389",
+        "inline-page-1215"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/PANORAMICA.jpg",
+      "dest": "PANORAMICA.jpg",
+      "status": "ok",
+      "bytes": 259804,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/meda-img.jpg",
+      "dest": "meda-img.jpg",
+      "status": "ok",
+      "bytes": 124633,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4868.jpg",
+      "dest": "SEB_4868.jpg",
+      "status": "ok",
+      "bytes": 69982,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4934006.jpg",
+      "dest": "SEB_4934006.jpg",
+      "status": "ok",
+      "bytes": 77771,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4932005.jpg",
+      "dest": "SEB_4932005.jpg",
+      "status": "ok",
+      "bytes": 79653,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4927004.jpg",
+      "dest": "SEB_4927004.jpg",
+      "status": "ok",
+      "bytes": 117033,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4899003.jpg",
+      "dest": "SEB_4899003.jpg",
+      "status": "ok",
+      "bytes": 69814,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4855002.jpg",
+      "dest": "SEB_4855002.jpg",
+      "status": "ok",
+      "bytes": 76261,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/SEB_4828001.jpg",
+      "dest": "SEB_4828001.jpg",
+      "status": "ok",
+      "bytes": 101560,
+      "tags": [
+        "inline-post-3389"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/10/greenerahub-7-8-ottobre.jpg",
+      "dest": "greenerahub-7-8-ottobre.jpg",
+      "status": "ok",
+      "bytes": 56849,
+      "tags": [
+        "featured-post-3224",
+        "inline-post-3224"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/10/foto1.jpg",
+      "dest": "foto1.jpg",
+      "status": "ok",
+      "bytes": 124943,
+      "tags": [
+        "inline-post-3224"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/10/room.jpg",
+      "dest": "room.jpg",
+      "status": "ok",
+      "bytes": 83190,
+      "tags": [
+        "inline-post-3224"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/09/survey-post.jpg",
+      "dest": "survey-post.jpg",
+      "status": "ok",
+      "bytes": 160486,
+      "tags": [
+        "featured-post-3034"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/09/survey.jpg",
+      "dest": "survey.jpg",
+      "status": "ok",
+      "bytes": 101020,
+      "tags": [
+        "inline-post-3034"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/09/newssettembre.jpg",
+      "dest": "newssettembre.jpg",
+      "status": "ok",
+      "bytes": 227149,
+      "tags": [
+        "featured-post-2969",
+        "inline-post-2969"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/09/NEWIDERA.jpg",
+      "dest": "NEWIDERA.jpg",
+      "status": "ok",
+      "bytes": 52671,
+      "tags": [
+        "featured-post-2859",
+        "inline-post-2859"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/07/assemblea.jpg",
+      "dest": "assemblea.jpg",
+      "status": "ok",
+      "bytes": 111419,
+      "tags": [
+        "featured-post-2847"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/07/www.future4prima.eu-6.jpg",
+      "dest": "www.future4prima.eu-6.jpg",
+      "status": "ok",
+      "bytes": 223735,
+      "tags": [
+        "inline-post-2847"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/07/F4P-survey.jpg",
+      "dest": "F4P-survey.jpg",
+      "status": "ok",
+      "bytes": 73367,
+      "tags": [
+        "featured-post-2816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/07/F4P-survey-stakeholder-identification.jpg",
+      "dest": "F4P-survey-stakeholder-identification.jpg",
+      "status": "ok",
+      "bytes": 92931,
+      "tags": [
+        "inline-post-2816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/GEH-Roma3-1.jpg",
+      "dest": "GEH-Roma3-1.jpg",
+      "status": "ok",
+      "bytes": 106639,
+      "tags": [
+        "featured-post-2546",
+        "inline-post-2546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/Immagine3.jpg",
+      "dest": "Immagine3.jpg",
+      "status": "ok",
+      "bytes": 95629,
+      "tags": [
+        "inline-post-2546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/Immagine1.jpg",
+      "dest": "Immagine1.jpg",
+      "status": "ok",
+      "bytes": 144370,
+      "tags": [
+        "inline-post-2546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/Immagine4.jpg",
+      "dest": "Immagine4.jpg",
+      "status": "ok",
+      "bytes": 153912,
+      "tags": [
+        "inline-post-2546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/GEH-logo-res_1.png",
+      "dest": "GEH-logo-res_1.png",
+      "status": "ok",
+      "bytes": 78943,
+      "tags": [
+        "inline-post-2546",
+        "featured-post-237",
+        "inline-post-237",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-33",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/UfMLogo.png",
+      "dest": "UfMLogo.png",
+      "status": "ok",
+      "bytes": 59256,
+      "tags": [
+        "featured-post-2449",
+        "inline-post-2449",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-33",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/SBEP.png",
+      "dest": "SBEP.png",
+      "status": "ok",
+      "bytes": 38911,
+      "tags": [
+        "featured-post-2422",
+        "inline-post-2422",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-33",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/Water4all-logo.png",
+      "dest": "Water4all-logo.png",
+      "status": "ok",
+      "bytes": 109137,
+      "tags": [
+        "featured-post-1405",
+        "inline-post-1405",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-33",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/w4all-1024x498.jpg",
+      "dest": "w4all-1024x498.jpg",
+      "status": "ok",
+      "bytes": 72729,
+      "tags": [
+        "inline-post-1405"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/w4all-2-1024x498.jpg",
+      "dest": "w4all-2-1024x498.jpg",
+      "status": "ok",
+      "bytes": 83103,
+      "tags": [
+        "inline-post-1405"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/Logo-MED-1-1024x554-1.png",
+      "dest": "Logo-MED-1-1024x554-1.png",
+      "status": "ok",
+      "bytes": 90082,
+      "tags": [
+        "featured-post-1353",
+        "inline-post-1353",
+        "inline-page-78",
+        "homepage-hero",
+        "inline-page-33",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/political-rollup.png",
+      "dest": "political-rollup.png",
+      "status": "ok",
+      "bytes": 781554,
+      "tags": [
+        "featured-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/event-gruppo.png",
+      "dest": "event-gruppo.png",
+      "status": "ok",
+      "bytes": 1089091,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/chairs.png",
+      "dest": "chairs.png",
+      "status": "ok",
+      "bytes": 998086,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/anto.jpg",
+      "dest": "anto.jpg",
+      "status": "ok",
+      "bytes": 251294,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/cristina.jpg",
+      "dest": "cristina.jpg",
+      "status": "ok",
+      "bytes": 266840,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510834573_a74976091d_h.jpg",
+      "dest": "53510834573_a74976091d_h.jpg",
+      "status": "ok",
+      "bytes": 305130,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510834463_afd8221932_h.jpg",
+      "dest": "53510834463_afd8221932_h.jpg",
+      "status": "ok",
+      "bytes": 286223,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53509776857_6712066525_h.jpg",
+      "dest": "53509776857_6712066525_h.jpg",
+      "status": "ok",
+      "bytes": 273125,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53509777077_677e23a762_k.jpg",
+      "dest": "53509777077_677e23a762_k.jpg",
+      "status": "ok",
+      "bytes": 251076,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510835483_170c3923af_h.jpg",
+      "dest": "53510835483_170c3923af_h.jpg",
+      "status": "ok",
+      "bytes": 440633,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/uditorio-1.jpg",
+      "dest": "uditorio-1.jpg",
+      "status": "ok",
+      "bytes": 326838,
+      "tags": [
+        "inline-post-966"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/flickr.png",
+      "dest": "flickr.png",
+      "status": "ok",
+      "bytes": 93923,
+      "tags": [
+        "inline-post-966",
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/gruppo-tagliata2.png",
+      "dest": "gruppo-tagliata2.png",
+      "status": "ok",
+      "bytes": 1067396,
+      "tags": [
+        "featured-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510563261_ed803beb93_k.jpg",
+      "dest": "53510563261_ed803beb93_k.jpg",
+      "status": "ok",
+      "bytes": 388578,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510997210_90370c797a_h.jpg",
+      "dest": "53510997210_90370c797a_h.jpg",
+      "status": "ok",
+      "bytes": 395494,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510883914_173daf7b67_k.jpg",
+      "dest": "53510883914_173daf7b67_k.jpg",
+      "status": "ok",
+      "bytes": 295174,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510732388_931f4e045a_h.jpg",
+      "dest": "53510732388_931f4e045a_h.jpg",
+      "status": "ok",
+      "bytes": 380897,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510732353_1521e0ec58_k.jpg",
+      "dest": "53510732353_1521e0ec58_k.jpg",
+      "status": "ok",
+      "bytes": 396947,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510563376_a0a0ac9277_c.jpg",
+      "dest": "53510563376_a0a0ac9277_c.jpg",
+      "status": "ok",
+      "bytes": 411008,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510563161_6b44c93fec_k.jpg",
+      "dest": "53510563161_6b44c93fec_k.jpg",
+      "status": "ok",
+      "bytes": 208191,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510562696_7d44538213_k.jpg",
+      "dest": "53510562696_7d44538213_k.jpg",
+      "status": "ok",
+      "bytes": 345666,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53509673302_acc8095d85_k.jpg",
+      "dest": "53509673302_acc8095d85_k.jpg",
+      "status": "ok",
+      "bytes": 382302,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53509672732_2d125ac28a_k.jpg",
+      "dest": "53509672732_2d125ac28a_k.jpg",
+      "status": "ok",
+      "bytes": 386784,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53509672962_0539b1f091_k.jpg",
+      "dest": "53509672962_0539b1f091_k.jpg",
+      "status": "ok",
+      "bytes": 449847,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/53510996860_3e7e0fc158_k.jpg",
+      "dest": "53510996860_3e7e0fc158_k.jpg",
+      "status": "ok",
+      "bytes": 316928,
+      "tags": [
+        "inline-post-963"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/F4P-EVENT-MODEL.png",
+      "dest": "F4P-EVENT-MODEL.png",
+      "status": "ok",
+      "bytes": 124213,
+      "tags": [
+        "featured-post-871",
+        "inline-post-871"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/picture-24.jpg",
+      "dest": "picture-24.jpg",
+      "status": "ok",
+      "bytes": 19492,
+      "tags": [
+        "inline-post-871"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/06/ERA_we-are-part-of-it_3_1.jpg",
+      "dest": "ERA_we-are-part-of-it_3_1.jpg",
+      "status": "ok",
+      "bytes": 67130,
+      "tags": [
+        "inline-page-3891",
+        "inline-page-78",
+        "homepage-hero",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/POSTER.png",
+      "dest": "POSTER.png",
+      "status": "ok",
+      "bytes": 1401696,
+      "tags": [
+        "inline-page-3546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/09/LEAFLET-FP4-UPDATE.png",
+      "dest": "LEAFLET-FP4-UPDATE.png",
+      "status": "ok",
+      "bytes": 473234,
+      "tags": [
+        "inline-page-3546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/logo.png",
+      "dest": "logo.png",
+      "status": "ok",
+      "bytes": 286442,
+      "tags": [
+        "inline-page-3546"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/news-letters1.png",
+      "dest": "news-letters1.png",
+      "status": "ok",
+      "bytes": 89434,
+      "tags": [
+        "inline-page-3543"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/news-letters2.png",
+      "dest": "news-letters2.png",
+      "status": "ok",
+      "bytes": 90273,
+      "tags": [
+        "inline-page-3543"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/news-letters3.png",
+      "dest": "news-letters3.png",
+      "status": "ok",
+      "bytes": 90633,
+      "tags": [
+        "inline-page-3543"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/12/news-letters4.png",
+      "dest": "news-letters4.png",
+      "status": "ok",
+      "bytes": 746281,
+      "tags": [
+        "inline-page-3543"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/newsletter1.jpg",
+      "dest": "newsletter1.jpg",
+      "status": "ok",
+      "bytes": 157364,
+      "tags": [
+        "inline-page-862"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/newsletter2.jpg",
+      "dest": "newsletter2.jpg",
+      "status": "ok",
+      "bytes": 172990,
+      "tags": [
+        "inline-page-862"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/newsletter3.jpg",
+      "dest": "newsletter3.jpg",
+      "status": "ok",
+      "bytes": 120552,
+      "tags": [
+        "inline-page-862"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/05/Sanaa-Zebakh.jpeg",
+      "dest": "Sanaa-Zebakh.jpeg",
+      "status": "ok",
+      "bytes": 94310,
+      "tags": [
+        "inline-page-816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/05/Sergej-e1715933400507.jpg",
+      "dest": "Sergej-e1715933400507.jpg",
+      "status": "ok",
+      "bytes": 167435,
+      "tags": [
+        "inline-page-816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/05/Katarzyna.jpg",
+      "dest": "Katarzyna.jpg",
+      "status": "ok",
+      "bytes": 640768,
+      "tags": [
+        "inline-page-816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/05/IAN-GAUCI-e1715963627474.jpg",
+      "dest": "IAN-GAUCI-e1715963627474.jpg",
+      "status": "ok",
+      "bytes": 24168,
+      "tags": [
+        "inline-page-816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/05/GIOVANNI-BIDOGLIO.jpg",
+      "dest": "GIOVANNI-BIDOGLIO.jpg",
+      "status": "ok",
+      "bytes": 76596,
+      "tags": [
+        "inline-page-816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/11/Vassiliki-Kalodimou.jpg",
+      "dest": "Vassiliki-Kalodimou.jpg",
+      "status": "ok",
+      "bytes": 318744,
+      "tags": [
+        "inline-page-816"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/03/gruppo-tagliata.jpg",
+      "dest": "gruppo-tagliata.jpg",
+      "status": "ok",
+      "bytes": 343489,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/lancio.png",
+      "dest": "lancio.png",
+      "status": "ok",
+      "bytes": 24359,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/DURATION.png",
+      "dest": "DURATION.png",
+      "status": "ok",
+      "bytes": 45129,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/MILLION.png",
+      "dest": "MILLION.png",
+      "status": "ok",
+      "bytes": 27796,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/04/f4p-timeline.jpg",
+      "dest": "f4p-timeline.jpg",
+      "status": "ok",
+      "bytes": 220302,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/COUNTRIES.png",
+      "dest": "COUNTRIES.png",
+      "status": "ok",
+      "bytes": 23023,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/partners-1.png",
+      "dest": "partners-1.png",
+      "status": "ok",
+      "bytes": 24900,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/mappa-partners.png",
+      "dest": "mappa-partners.png",
+      "status": "ok",
+      "bytes": 1676898,
+      "tags": [
+        "inline-page-109"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2024/02/partners.png",
+      "dest": "partners.png",
+      "status": "ok",
+      "bytes": 375624,
+      "tags": [
+        "inline-page-109",
+        "inline-page-78",
+        "homepage-hero",
+        "homepage"
+      ]
+    },
+    {
+      "url": "https://future4prima.eu/wp-content/uploads/2025/12/F4P_Policy_Brief_1_v3_card_vertical.png",
+      "dest": "F4P_Policy_Brief_1_v3_card_vertical.png",
+      "status": "ok",
+      "bytes": 166805,
+      "tags": [
+        "inline-page-41"
+      ]
+    }
+  ]
+}

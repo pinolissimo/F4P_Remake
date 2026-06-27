@@ -1,0 +1,433 @@
+/* F4P — Homepage sections, sliders, LinkedIn, banners */
+
+.vds-container--wide {
+  max-width: var(--vds-max-width-wide, 1200px);
+}
+
+/* Posts sections — news vs events differentiation */
+.f4p-section-eyebrow {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 12px;
+  border-radius: var(--vds-radius-pill, 999px);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.f4p-section--news .f4p-section-eyebrow {
+  color: var(--f4p-blue, #1370b7);
+  background: rgba(19, 112, 183, 0.12);
+}
+
+.f4p-section--events .f4p-section-eyebrow {
+  color: #94c125;
+  background: rgba(148, 193, 37, 0.16);
+}
+
+.f4p-section-cta {
+  margin: clamp(24px, 4vw, 40px) 0 0;
+  text-align: center;
+}
+
+.f4p-btn--news {
+  background: var(--f4p-blue, #1370b7);
+  color: #fff;
+}
+
+.f4p-btn--news:hover {
+  background: #0f5f9e;
+}
+
+.f4p-btn--events {
+  background: #94c125;
+  color: #1d1d1f;
+}
+
+.f4p-btn--events:hover {
+  background: #7fa01f;
+}
+
+.f4p-page--news .f4p-section-head h1 {
+  color: var(--f4p-blue, #1370b7);
+}
+
+.f4p-page--events .f4p-section-head h1 {
+  color: #94c125;
+}
+
+/* LinkedIn feed */
+.f4p-linkedin-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}
+
+.f4p-linkedin-feed {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+}
+
+.f4p-linkedin-feed__elfsight-mount {
+  width: 100%;
+  min-height: 280px;
+}
+
+.f4p-linkedin-feed__elfsight-mount [class*="elfsight-app-"] {
+  width: 100%;
+}
+
+.f4p-linkedin-feed__viewport {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.f4p-linkedin-feed__track-wrap {
+  flex: 1;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.f4p-linkedin-feed__track {
+  display: flex;
+  gap: var(--f4p-slide-gap, 20px);
+  overflow-x: auto;
+  scroll-behavior: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-block: 4px;
+}
+
+.f4p-linkedin-feed__track::-webkit-scrollbar {
+  display: none;
+}
+
+.f4p-linkedin-feed__nav {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--vds-color-border, rgba(0, 0, 0, 0.12));
+  border-radius: 50%;
+  background: var(--vds-color-surface, #fff);
+  color: var(--vds-color-text-primary, #1d1d1f);
+  cursor: pointer;
+  transition: transform var(--vds-motion-fast, 0.2s) var(--vds-ease, ease),
+    box-shadow var(--vds-motion-fast, 0.2s) var(--vds-ease, ease);
+}
+
+.f4p-linkedin-feed__nav:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--vds-shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.08));
+}
+
+.f4p-linkedin-feed__nav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.f4p-linkedin-feed__empty {
+  margin: 0;
+  padding: 32px 16px;
+  text-align: center;
+  color: var(--vds-color-text-secondary, #6e6e73);
+}
+
+.f4p-li-card {
+  flex: 0 0 calc((100% - (var(--f4p-slides-visible, 1) - 1) * var(--f4p-slide-gap, 20px)) / var(--f4p-slides-visible, 1));
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--vds-color-surface, #fff);
+  box-shadow: var(--vds-shadow-md, 0 4px 16px rgba(0, 0, 0, 0.06));
+  cursor: pointer;
+  transition: transform var(--vds-motion-normal, 0.32s) var(--vds-ease, ease),
+    box-shadow var(--vds-motion-normal, 0.32s) var(--vds-ease, ease);
+}
+
+.f4p-li-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--vds-shadow-lg, 0 10px 30px rgba(0, 0, 0, 0.08));
+}
+
+.f4p-li-card__media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--vds-color-surface-2, #f5f5f7);
+}
+
+.f4p-li-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.f4p-li-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+  padding: 16px;
+}
+
+.f4p-li-card__badge {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0077b5;
+  background: rgba(0, 119, 181, 0.12);
+}
+
+.f4p-li-card__date {
+  font-size: 0.82rem;
+  color: var(--vds-color-text-secondary, #6e6e73);
+}
+
+.f4p-li-card__title {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.f4p-li-card__excerpt {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--vds-color-text-secondary, #6e6e73);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.f4p-li-card__footer {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.f4p-li-card__read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  font-weight: 700;
+  color: var(--vds-color-text-primary, #1d1d1f);
+  cursor: pointer;
+}
+
+.f4p-li-card__read-more svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 767px) {
+  .f4p-li-card {
+    width: min(300px, calc(100vw - 40px));
+  }
+
+  .f4p-linkedin-feed__nav {
+    display: none;
+  }
+}
+
+/* Homepage — project banner (hero → news) */
+f4p-project-banner {
+  display: block;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
+}
+
+.f4p-project-banner__inner {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.f4p-project-banner__media-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.f4p-project-banner__media {
+  overflow: hidden;
+  aspect-ratio: 4 / 1;
+  background: #0a4d7a;
+}
+
+.f4p-project-banner__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 0.6s ease;
+  will-change: transform;
+}
+
+.f4p-project-banner__media:hover img,
+.f4p-project-banner__media:focus-within img {
+  transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .f4p-project-banner__media img {
+    transition: none;
+    will-change: auto;
+  }
+
+  .f4p-project-banner__media:hover img,
+  .f4p-project-banner__media:focus-within img {
+    transform: none;
+  }
+}
+
+.f4p-project-banner__cta {
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+  text-align: center;
+  padding: clamp(24px, 5vw, 40px) clamp(20px, 5vw, 40px);
+  background: var(--f4p-blue, #1370b7);
+  color: #fff;
+}
+
+.f4p-project-banner__title {
+  margin: 0;
+  font-family: var(--f4p-nav-font, "Red Hat Display", sans-serif);
+  font-size: clamp(1.125rem, 2vw + 0.5rem, 1.75rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.f4p-project-banner__desc {
+  margin: 0;
+  max-width: 52ch;
+  font-size: clamp(0.875rem, 1.2vw + 0.4rem, 1.125rem);
+  line-height: 1.5;
+  opacity: 0.95;
+}
+
+.f4p-project-banner__btn {
+  margin-top: 4px;
+  padding: 10px 24px;
+  font-size: clamp(0.8125rem, 0.8vw + 0.65rem, 0.9375rem);
+  border: 2px solid #fff;
+}
+
+.f4p-project-banner__btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Homepage — PRIMA banner (news → events) */
+f4p-prima-banner {
+  display: block;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 200px;
+  margin-bottom: 100px;
+}
+
+.f4p-prima-banner__inner {
+  display: block;
+}
+
+.f4p-prima-banner__link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.f4p-prima-banner__media {
+  overflow: hidden;
+  aspect-ratio: 4 / 1;
+  border-radius: var(--vds-radius-lg, 16px);
+  background: var(--vds-color-surface-2, #f5f5f7);
+}
+
+.f4p-prima-banner__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+  transition: transform 0.6s ease;
+  will-change: transform;
+}
+
+.f4p-prima-banner__media:hover img,
+.f4p-prima-banner__link:focus-visible img {
+  transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .f4p-prima-banner__media img {
+    transition: none;
+    will-change: auto;
+  }
+
+  .f4p-prima-banner__media:hover img {
+    transform: none;
+  }
+}
+
+@media (min-width: 480px) {
+  .f4p-project-banner__cta {
+    gap: 14px;
+    padding-block: clamp(28px, 4.5vw, 44px);
+  }
+}
+
+@media (min-width: 768px) {
+  .f4p-project-banner__cta {
+    gap: 16px;
+    padding-block: clamp(32px, 4vw, 48px);
+  }
+
+  .f4p-project-banner__btn {
+    padding: 12px 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .f4p-project-banner__desc {
+    max-width: 58ch;
+  }
+}
+
+@media (min-width: 1280px) {
+  .f4p-project-banner__cta {
+    padding-inline: clamp(40px, 6vw, 80px);
+  }
+}
+
+@media (min-width: 1536px) {
+  .f4p-project-banner__title {
+    font-size: 1.75rem;
+  }
+
+  .f4p-project-banner__desc {
+    font-size: 1.125rem;
+  }
+}

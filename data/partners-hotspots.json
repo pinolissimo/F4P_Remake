@@ -1,0 +1,154 @@
+{
+  "mapSrc": "assets/imported/mappa-partners.webp",
+  "mapWidth": 1441,
+  "mapHeight": 839,
+  "partners": [
+    {
+      "id": "da62d4a",
+      "name": "MUR",
+      "url": "https://www.mur.gov.it/it/ministero/sedi-e-strutture",
+      "left": 46,
+      "top": 43
+    },
+    {
+      "id": "fbccb9f",
+      "name": "UNISI",
+      "url": "http://www.unisi.it/",
+      "left": 43,
+      "top": 37
+    },
+    {
+      "id": "e4ca98a",
+      "name": "FCT",
+      "url": "https://www.fct.pt/",
+      "left": 11,
+      "top": 54
+    },
+    {
+      "id": "e7009a2",
+      "name": "CIHEAM",
+      "url": "http://www.iamb.it/",
+      "left": 53,
+      "top": 46
+    },
+    {
+      "id": "5478e7d",
+      "name": "CIRAD",
+      "url": "http://www.cirad.fr/",
+      "left": 32,
+      "top": 37
+    },
+    {
+      "id": "611bd15",
+      "name": "XM",
+      "url": "http://mcst.gov.mt/",
+      "left": 49,
+      "top": 64
+    },
+    {
+      "id": "0b70745",
+      "name": "GSRI",
+      "url": "https://gsri.gov.gr/en/",
+      "left": 63,
+      "top": 59
+    },
+    {
+      "id": "e6761e3",
+      "name": "TÜBİTAK",
+      "url": "https://www.tubitak.gov.tr/",
+      "left": 77,
+      "top": 51
+    },
+    {
+      "id": "f97f399",
+      "name": "HCST",
+      "url": "http://www.hcst.gov.jo/",
+      "left": 84,
+      "top": 78
+    },
+    {
+      "id": "ff14647",
+      "name": "PRIMA",
+      "url": "https://prima-med.org/",
+      "left": 29,
+      "top": 44
+    },
+    {
+      "id": "21e828e",
+      "name": "MOST",
+      "url": "https://www.gov.il/en/departments/ministry_of_science_and_technology/govil-landing-page",
+      "left": 80,
+      "top": 78
+    },
+    {
+      "id": "d56db47",
+      "name": "ASRT",
+      "url": "http://www.asrt.sci.eg/",
+      "left": 75.5,
+      "top": 83
+    },
+    {
+      "id": "72d4118",
+      "name": "DLR",
+      "url": "http://www.dlr.de/",
+      "left": 41,
+      "top": 2
+    },
+    {
+      "id": "ea3302a",
+      "name": "MZO",
+      "url": "http://www.mzo.hr/",
+      "left": 51,
+      "top": 29
+    },
+    {
+      "id": "d9aaeab",
+      "name": "MESRESI",
+      "url": "https://www.enssup.gov.ma/en",
+      "left": 14,
+      "top": 70
+    },
+    {
+      "id": "a420843",
+      "name": "MHESR",
+      "url": "http://www.mes.tn/",
+      "left": 42,
+      "top": 61
+    },
+    {
+      "id": "9672a7f",
+      "name": "META",
+      "url": "https://www.meta-group.com/",
+      "left": 47,
+      "top": 46
+    },
+    {
+      "id": "288641d",
+      "name": "AEI",
+      "url": "https://www.aei.gob.es/",
+      "left": 21,
+      "top": 49
+    },
+    {
+      "id": "263c8ad",
+      "name": "CSIC",
+      "url": "https://www.csic.es/en",
+      "left": 18,
+      "top": 48
+    },
+    {
+      "id": "8127d19",
+      "name": "MIR",
+      "url": "https://www.mig.government.bg/contact/?lang=en",
+      "left": 63,
+      "top": 42
+    },
+    {
+      "id": "99c0880",
+      "name": "CYI",
+      "url": "https://www.cyi.ac.cy/",
+      "left": 79,
+      "top": 67
+    }
+  ]
+}
